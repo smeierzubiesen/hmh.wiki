@@ -1,0 +1,1 @@
+&copy; 2000-2016 by Mitos Kalandiel
