@@ -1,6 +1,6 @@
-# Handmade Hero[ine]
+# Handmade Hero*ine*
 
-Welcome to the Handmade Hero(ine) wiki!
+Welcome to the Handmade Hero*ine* wiki!
 
 Please refer to the [[Initial Setup]] Procedure before you simply dive in.
 
