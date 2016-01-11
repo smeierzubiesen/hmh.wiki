@@ -1,3 +1,3 @@
- - MenuItem 1
+ - [Initial Setup]
  - MenuItem 2
  - MenuItem 3
